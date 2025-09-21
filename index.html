@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birth Day Dahliz Fatma</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            background: 0;
+            linear-gradient(135deg, #ff9a9e, #fad0c4);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: "Comic Sans MS", cursive, sans-serif;
+            overflow: hidden;
+        }
+        h1{
+            font-size: 2.5em;
+            color: #fff;
+            text-shadow:  2px 2px 6px rgba(0,0,0,0.3);
+            margin-bottom: 20px;
+            animation: glow 1.5s infinite alternate;
+            text-align: center;
+        }
+        @keyframes glow{
+            from{ text-shadow: 0 0 10px #f87fab; }
+            to{ text-shadow: 0 0 20px #8a4c4c;}
+        }
+        .cake{
+            position: relative;
+            width: 100px;
+            height: 70px;
+            background: #c53263;
+            border-radius: 10px;
+            box-shadow: inset 0 -10px #cc3366;
+        }
+        .candle{
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            width: 5px;
+            height: 40px;
+            background: #3f3535;
+            border-radius:  3px;
+            transform: translate(-50%)
+        }
+        .frlam{
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            width: 15px;
+            height: 15px;
+            background: #ff0;
+            border-radius: 50%;
+            transform: translateX(-50%);
+            animation: flicker 0.3s infinite alternate;
+        }
+        @keyframes flicker{
+            from{ transform: translateX(-50%)scale(1); opacity: 1;}
+            to{transform: translateX(-50%)scale(1.2); opacity: 0.7; }
+        }
+        .conetti{
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            top: -10px;
+            animation: fall 3s infinite;
+        }
+        @keyframes fall{
+            0%{ transform: translateY(0)rotate(0deg);}
+            100%{transform: translateY(100vh)rotate(360deg);}
+        }
+    </style>
+</head>
+<body>
+    <h1>Happy Birthday <br> Dahliz </h1>
+    <div class="cake">
+        <div class="candle"></div>
+        <div class="flame"></div>
+    </div>
+     <!-- confetti pieces -->
+    <div class="confetti" style="left: 10%;
+    background: yellow;
+    animation-delay: 0s;"></div>
+    <div class="confetti" style="left: 30%;
+     background: blue;
+     animation-delay: 0.5s;"></div>
+    <div class="confetti" style="left: 50%;
+    background: green;
+    animation-delay: 1s;"></div>
+    <div class="confetti" style="left: 70%;
+    background: rgb(197, 90, 197);
+    animation-delay: 1.5s;"></div>
+    <div class="confetti" style="left: 90%;
+    background: orange;
+    animation-delay: 2s;"></div>
+</body>
+</html>
